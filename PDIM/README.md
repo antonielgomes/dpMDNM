@@ -47,7 +47,7 @@ They are meaningful for monitoring the quality and `convergence` of data.
 ### Reference
 If you use dpMDNM or PDIM, please refer to the following publication:
 
-Gomes, A. A. S.; Costa, M. G. S.; Louet, M.; Floquet, N.; Bisch, P. M.; Perahia, D. Extended Sampling of Macromolecular Conformations from Uniformly Distributed Points on Multidimensional Normal Mode Hyperspheres.  _J. Chem. Theory Comput._ **2024**, XX (X), XXX-XXX. DOI: [10.1021/acs.jctc.4c01054](https://doi.org/10.1021/acs.jctc.4c01054)
+Gomes, A. A. S.; Costa, M. G. S.; Louet, M.; Floquet, N.; Bisch, P. M.; Perahia, D. Extended Sampling of Macromolecular Conformations from Uniformly Distributed Points on Multidimensional Normal Mode Hyperspheres.  _J. Chem. Theory Comput._ **2024**, 20 (24), 10770–10786. DOI: [10.1021/acs.jctc.4c01054](https://doi.org/10.1021/acs.jctc.4c01054)
 
 ### Contact
 Questions or suggestions should be addressed to antonielaugusto@gmail.com
