@@ -14,7 +14,7 @@ Uniform sets of vectors separated by 1 Å from 2 to 8 dimensions (1.05 Å in 3 d
 They can be used as weights for combining vectors in `orthogonal spaces`.
 
 ### Code availability
-PDIM is written in `Python` and uses `numpy` and `scipy` libraries for calculations. The code is available ([PDIM.py](https://github.com/antonielgomes/dpMD/blob/main/PDIM/PDIM.py)) for those who are interested in optimizing it according to their own needs. However, a standalone executable is available for [Linux](https://google.com) and [Windows](https://google.com).
+PDIM is written in `Python` and uses `numpy` and `scipy` libraries for calculations. The code is available ([PDIM.py](https://github.com/antonielgomes/dpMD/blob/main/PDIM/PDIM.py)) for those who are interested in optimizing it according to their own needs.
 
 ### Usage
 PDIM reads input variables directly from the command line:
@@ -23,10 +23,13 @@ python3 PDIM.py -p 10 -d 3 -c 10 -t 0.01 -m classical -o n -s exp
 ```
 or using the standalone script:
 ```
-./PDIM -p 10 -d 3 -c 10 -t 0.01 -m classical -o n -s exp
+./PDIM.py -p 10 -d 3 -c 10 -t 0.01 -m classical -o n -s exp
 ```
 In this example, 10 points (-p, integer) are distributed in a sphere of 3 dimensions (-d, integer). 10 minimization cycles (-c, integer) are performed, with a tolerance energy (-t, float) of 0.001 per cycle. The classical minimization algorithm (-m, string) is used without outputting every minimization step (-o, string). The exponent s is incremented (-s, string) by a power of 2 after each minimization cycle.
-
+For multiprocessors, call 4 CPUs:
+```
+./PDIM_nproc.py -p 10 -d 3 -c 10 -t 0.01 -m classical -o n -s exp -n 4
+```
 PDIM generates `start.txt` and `points.txt` files, which correspond to the initial and final sets of points, respectively.
 
 During minimization, the following variables are printed in every step:
